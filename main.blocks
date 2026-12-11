@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="j22eE6*DbK2w+Mk*a$-7" x="0" y="0"><statement name="HANDLER"><block type="controls_if" id="kZ_SEbXO2zLIS12D|`0@"><mutation else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="c+~*DNO!MnH.uhHj(uN@"><field name="BOOL">TRUE</field></shadow><block type="device_get_button2" id="*yZ|f;iYa.D/sIlWQFVT"><field name="NAME">Button.A</field></block></value><statement name="DO0"><block type="device_print_message" id="zweCO+GVg[-e#Qw;p=ia"><value name="text"><shadow type="text" id=",%V=+O?Om?B~97u^HV*]"><field name="TEXT">Habitants de bagdad</field></shadow></value></block></statement><statement name="ELSE"><block type="controls_repeat_ext" id="%b/mF[tp]=XJ:_2mq2gV"><value name="TIMES"><shadow type="math_whole_number" id="F?c1+61?w7tC8IYsnue$"><field name="NUM">4</field></shadow></value><statement name="DO"><block type="device_show_leds" id="m9=6E[mbMod#A`RPw.D@"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . # . . .
+        `</field></block></statement></block></statement></block></statement></block></xml>
